@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.CraftLink">
         <activity
-            android:name=".MainActivity"
+            android:name=".SplashActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
@@ -21,6 +21,20 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".common.auth.AuthActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".worker.WorkerMainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".customer.CustomerMainActivity"
+            android:exported="false"
+            android:label="@string/title_activity_customer_main"
+            android:theme="@style/Theme.CraftLink"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
